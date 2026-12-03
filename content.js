@@ -1,0 +1,93 @@
+/* =====================================================================
+   ADVENT CALENDAR — LAUTREC EN FÊTE
+   ---------------------------------------------------------------------
+   Settings, FAQ and published days. This is the only file to edit for
+   content; the rest of the site does not need to change.
+
+   Quick rules:
+   - Every text goes between double quotes "…". Inside a text, write \"
+     for a double quote (or use French quotes « »).
+   - Keep the trailing comma after each line / block.
+   - Line break in a text: \n  (two \n = new paragraph).
+   - Bold: **like this**.
+   - Images go in assets/img/ (jpg, png, webp, svg).
+   - Lines starting with // are comments.
+   Texts shown to visitors stay in French.
+   ===================================================================== */
+
+window.CALENDAR = {
+
+  settings: {
+    year: 2026,
+
+    // First day of the calendar: 10 December (confirmed on 02/12).
+    // Still configurable. Days run from here to lastDay.
+    firstDay: 10,
+    lastDay: 24,
+
+    // Design option: "night" (fir-green background)
+    //             or "day"   (logo yellow background)
+    style: "day",
+
+    // How a day opens: "scratch" (scratch-off ticket)
+    //               or "door"    (the tile swings open like a door)
+    reveal: "scratch",
+
+    // Time zone used to decide which day it is.
+    timeZone: "Europe/Paris",
+
+    // Preview mode: add ?preview to the URL to simulate a date
+    // (e.g. index.html?preview&date=2026-12-18). Off on the live site.
+    previewEnabled: false,
+
+    // Social links shown in the footer.
+    socials: [
+      { name: "Instagram", url: "https://www.instagram.com/comite_lautrec/" },
+      { name: "Facebook", url: "https://www.facebook.com/comitedesfeteslautrec" },
+    ],
+  },
+
+  /* -------------------------------------------------------------------
+     FAQ (shown below the calendar). Add, remove or reorder freely.
+     {first} and {last} are replaced by the first and last day.
+     ------------------------------------------------------------------- */
+  faq: [
+    {
+      question: "Pourquoi un calendrier de l'avent ?",
+      answer: "Du {first} au {last} décembre, une case s'ouvre chaque jour : nos annonces, les infos de nos prochaines fêtes, et aussi des souvenirs en photos et en vidéos.\n\nGrattez, découvrez, partagez !",
+    },
+    {
+      question: "Pourquoi ça démarre le {first} ?",
+      answer: "Bah… parce qu'on s'y est pris un peu tard pour le préparer ^^\n\nMais promis, il y a de quoi faire jusqu'au {last} !",
+    },
+    {
+      question: "J'ai raté un jour, c'est grave ?",
+      answer: "Pas du tout : les cases des jours passés restent ouvertes, vous pouvez les gratter quand vous voulez.",
+    },
+    {
+      question: "Comment ne rien rater ?",
+      answer: "Chaque jour, on publie le lien de la case du jour sur Instagram et Facebook. Suivez-nous !",
+    },
+  ],
+
+  /* -------------------------------------------------------------------
+     DAYS (one block per day, keyed by the day of December)
+     Fields (all optional except title):
+       category : "announcement", "memory" or "contest" (coloured badge)
+       title    : heading of the day
+       text     : body text
+       image    : image path, e.g. "assets/img/cases/poster.jpg"
+       caption  : short line under the image
+       video    : YouTube video id (what follows v= in the URL)
+                  or a video file: "assets/videos/teaser.mp4"
+       link     : { label: "Réserver", url: "https://…" }
+       animation: "name" → a special animation replaces the scratch card
+                  (its files are added on that day).
+     Upcoming days are NOT in this repository: they are kept elsewhere
+     and each one is added here at midnight on its day.
+     ------------------------------------------------------------------- */
+  days: {
+    // Published days are appended below, one per day, at midnight.
+    // ⇣ AUTOMATIC PUBLISHING ⇣
+  },
+};

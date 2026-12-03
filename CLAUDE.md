@@ -1,8 +1,13 @@
 # Contexte du projet · Calendrier de l'avent « Lautrec en fête »
 
 Ce fichier rassemble tout ce qu'il faut savoir pour travailler sur ce site
-(pour les bénévoles comme pour un assistant de code). Le langage du projet
-est le **français** : code commenté, contenus et échanges en français.
+(pour les bénévoles comme pour un assistant de code). Langues : les **textes visibles
+du site** et les échanges sont en **français** ; le **code** (noms de
+fichiers, variables, classes CSS, commentaires) et les **messages de
+commit** sont en **anglais**, au format
+[Conventional Commits](https://www.conventionalcommits.org/fr/)
+(`feat:`, `fix:`, `docs:`, `refactor:`, `chore:`…), demande de Benjamin
+du 03/12/2026.
 
 ## Le comité
 
@@ -19,15 +24,16 @@ Un petit site « calendrier de l'avent » pour faire les annonces du comité
 auprès du public :
 
 - Une case par jour en décembre. **Début le 10 décembre** (confirmé par
-  Benjamin le 02/12/2026), toujours réglable dans `contenu.js`
-  (`premierJour`). Fin le 24.
+  Benjamin le 02/12/2026), toujours réglable dans `content.js`
+  (`firstDay`). Fin le 24.
 - Chaque jour, le comité publie sur ses réseaux un lien vers la case du
   jour (`https://lautrecenfete.bananapps.fr/#jour-15`). Le visiteur
   **gratte** (ou **ouvre**) la case et découvre l'annonce : texte, photo,
   vidéo, lien. Les cases peuvent aussi dévoiler des **souvenirs** (photos,
   vidéos des fêtes passées) : c'est expliqué dans la FAQ sous le
-  calendrier (`faq` dans `contenu.js`). Chaque case a une catégorie
-  (`annonce`, `souvenir`, `jeu`) affichée en étiquette.
+  calendrier (`faq` dans `content.js`). Chaque case a une catégorie
+  (`announcement`, `memory`, `contest`) affichée en étiquette
+  (« Annonce », « Souvenir », « Jeu concours »).
 - Les cases des **jours passés** restent ouvrables, les **jours futurs**
   sont verrouillés (cadenas + message « Patience ! »).
 - **Mobile d'abord** : la majorité du public arrive depuis Facebook /
@@ -51,21 +57,21 @@ Couleurs (tirées du logo) :
 Polices (Google Fonts) : **Lilita One** (titres, proche du lettrage du
 logo), **Nunito** (texte), **Pacifico** (devise, avec parcimonie).
 
-Deux pistes proposées dans `contenu.js` → `style`. **Retenue : `jour`**
-(fond jaune) depuis le 01/12/2026 ; `nuit` reste disponible :
+Deux pistes proposées dans `content.js` → `style`. **Retenue : `day`**
+(fond jaune) depuis le 01/12/2026 ; `night` reste disponible :
 
-- **`nuit`** « Nuit de fête » : fond vert sapin, guirlande lumineuse,
+- **`night`** « Nuit de fête » : fond vert sapin, guirlande lumineuse,
   neige qui tombe, cases colorées comme des petites portes en papier.
-- **`jour`** « Jour de fête » : fond jaune du logo, mêmes éléments, plus
+- **`day`** « Jour de fête » : fond jaune du logo, mêmes éléments, plus
   lumineux et plus proche du blason.
 
-Deux façons d'ouvrir une case, réglage `ouverture`. **Retenue :
-`grattage`** (validé par Benjamin le 01/12/2026) :
+Deux façons d'ouvrir une case, réglage `reveal`. **Retenue :
+`scratch`** (validé par Benjamin le 01/12/2026) :
 
-- **`grattage`** : une fenêtre s'ouvre avec un ticket doré à gratter au
+- **`scratch`** : une fenêtre s'ouvre avec un ticket doré à gratter au
   doigt ; au-delà de 50 % gratté, tout se dévoile (bouton « Tout dévoiler »
   pour ceux qui ne veulent pas gratter).
-- **`porte`** : la case pivote comme une porte puis l'annonce s'affiche.
+- **`door`** : la case pivote comme une porte puis l'annonce s'affiche.
 
 En-tête : logo, « Le comité des fêtes de Lautrec vous présente son »,
 titre « Calendrier de l'avent », devise. Sous le calendrier : une FAQ
@@ -74,7 +80,7 @@ titre « Calendrier de l'avent », devise. Sous le calendrier : une FAQ
 identiques sur les deux fonds. Décor du bas : moulin, fût de bière avec
 bonnet de Noël, chopes qui trinquent. Pied de page : liens Instagram
 (https://www.instagram.com/comite_lautrec/) et Facebook
-(https://www.facebook.com/comitedesfeteslautrec), réglage `reseaux`.
+(https://www.facebook.com/comitedesfeteslautrec), réglage `socials`.
 
 ### Contenu des cases : jamais dans ce dépôt à l'avance
 
@@ -88,8 +94,8 @@ Chaque nuit à **minuit (heure de Paris)**, du 10 au 24 décembre, une tâche
 planifiée de Claude publie la case du jour :
 
 ```bash
-node outils/publier-case.js <dossier-privé> <jour>   # ajoute la case à contenu.js
-git commit -am "Case du <jour> décembre" && git push origin main
+node tools/publish-day.js <private-dir> <day>   # adds the day to content.js
+git commit -am "feat(content): publish day <day>" && git push origin main
 ```
 
 GitHub Pages redéploie en une minute environ. Entre minuit et la
@@ -104,34 +110,34 @@ contenu avant son jour. Les tests de rendu se font dans l'aperçu Claude.
 
 ```
 index.html            page unique (le calendrier)
-contenu.js            ⇐ RÉGLAGES, FAQ et cases DÉJÀ publiées
-outils/publier-case.js  publication d'une case depuis le dossier privé
+content.js            ⇐ RÉGLAGES, FAQ et cases DÉJÀ publiées
+tools/publish-day.js  publication d'une case depuis le dossier privé
 assets/css/style.css  styles (mobile d'abord, thèmes nuit/jour)
 assets/js/app.js      logique : dates, grille, grattage, neige, partage, aperçu
-assets/img/           logo et icônes (assets/img/cases/ : images des cases publiées)
+assets/img/           logo et icônes (assets/img/days/ : images des cases publiées)
 CNAME                 domaine GitHub Pages : lautrecenfete.bananapps.fr
 ```
 
 Site 100 % statique, sans compilation ni dépendance : HTML + CSS + JS.
-`contenu.js` est un fichier JavaScript (et non JSON) pour accepter des
+`content.js` est un fichier JavaScript (et non JSON) pour accepter des
 commentaires et fonctionner même en ouvrant `index.html` directement.
 
 ## Règles de fonctionnement
 
 - La date du jour est calculée dans le fuseau **Europe/Paris** (réglage
-  `fuseau`), à minuit une nouvelle case s'ouvre.
+  `timeZone`), à minuit une nouvelle case s'ouvre.
 - Les cases déjà ouvertes sont mémorisées dans le navigateur du visiteur
   (`localStorage`), pour afficher « Ouverte » et ne pas refaire gratter.
 - La dernière case (24) s'élargit pour remplir la fin de la grille quand
   il reste de la place sur la ligne.
 - Une case peut avoir `animation: "nom"` : le fichier
-  `assets/js/animations/nom.js` (et `.css`) est ajouté le jour même et
+  `assets/js/animations/<nom>.js` (et `assets/css/animations/<nom>.css`) est ajouté le jour même et
   remplace le grattage. Sans lui, grattage normal.
 - Lien direct vers une case : `#jour-N` (ouvre la case si elle est
   disponible, sinon affiche « Patience »).
-- **Mode aperçu** (`index.html?apercu&date=2026-12-18`) : barre noire
+- **Mode aperçu** (`index.html?preview&date=2026-12-18`) : barre noire
   pour simuler une date, changer de design ou de mode d'ouverture.
-  Désactivé en ligne (`apercuAutorise: false`) ; l'aperçu avec le contenu
+  Désactivé en ligne (`previewEnabled: false`) ; l'aperçu avec le contenu
   à venir est une page privée Claude, pas ce site.
 
 ## Lancer en local
@@ -140,7 +146,7 @@ commentaires et fonctionner même en ouvrant `index.html` directement.
 git clone https://github.com/bdeneux/cdf-lautrec-calendar
 cd cdf-lautrec-calendar
 python3 -m http.server 8000
-# puis ouvrir http://localhost:8000/?apercu&date=2026-12-18
+# puis ouvrir http://localhost:8000/?preview&date=2026-12-18
 ```
 
 (Ouvrir directement `index.html` dans un navigateur marche aussi.)
