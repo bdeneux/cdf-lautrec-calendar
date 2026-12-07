@@ -13,6 +13,7 @@
     lastDay: 24,
     style: "day",
     reveal: "scratch",
+    lights: "soft",
     timeZone: "Europe/Paris",
     previewEnabled: true,
   }, DATA.settings || {});
@@ -105,6 +106,7 @@
   var root = document.documentElement;
   root.setAttribute("data-style", S.style === "night" ? "night" : "day");
   root.setAttribute("data-reveal", S.reveal === "door" ? "door" : "scratch");
+  root.setAttribute("data-lights", S.lights);
 
   /* ---------- Welcome banner ---------- */
   function updateBanner() {
@@ -478,15 +480,22 @@
     var d = "M0 6";
     var seg = w / 3;
     for (var k = 0; k < 3; k++) d += " Q" + (seg * k + seg / 2) + " 30 " + (seg * (k + 1)) + " 6";
+    s += '<defs><filter id="glow" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="3.5"/></filter></defs>';
     s += '<path class="wire" d="' + d + '"/>';
     for (var i = 0; i < n; i++) {
       var x = (i + .5) * (w / n);
       var t = (x % seg) / seg;
       var y = 6 + 2 * t * (1 - t) * 24; // sits on the wire's curve
       var col = colors[i % colors.length];
-      s += '<g transform="translate(' + x.toFixed(1) + " " + y.toFixed(1) + ') rotate(' + (i % 2 ? 8 : -8) + ')">' +
+      // --d: random delay so the bulbs do not all blink together;
+      // group-N: used by the "chase" effect (three groups taking turns)
+      var delay = "--d:" + (-Math.random() * 6).toFixed(2) + "s";
+      s += '<g class="light group-' + (i % 3) + '" style="' + delay + '" transform="translate(' + x.toFixed(1) + " " + y.toFixed(1) + ') rotate(' + (i % 2 ? 8 : -8) + ')">' +
+        '<ellipse class="halo" cx="0" cy="10" rx="10" ry="12" fill="' + col + '" filter="url(#glow)"/>' +
         '<rect class="bulb-cap" x="-3" y="-1" width="6" height="5" rx="1"/>' +
-        '<ellipse class="bulb" cx="0" cy="10" rx="5.5" ry="8" fill="' + col + '" style="color:' + col + ";animation-delay:" + ((i % 5) * .45) + 's"/></g>';
+        '<ellipse class="bulb-off" cx="0" cy="10" rx="5.5" ry="8"/>' +
+        '<ellipse class="bulb" cx="0" cy="10" rx="5.5" ry="8" fill="' + col + '"/>' +
+        '<ellipse class="bulb-shine" cx="-1.8" cy="6.5" rx="1.6" ry="2.6"/></g>';
     }
     el.innerHTML = s + "</svg>";
   }
@@ -556,11 +565,16 @@
     bar.innerHTML = "<b>Aperçu</b>" +
       '<label for="pv-date">Date simulée <select id="pv-date">' + opts + "</select></label>" +
       '<label for="pv-style">Design <select id="pv-style"><option value="night">Nuit de fête</option><option value="day">Jour de fête</option></select></label>' +
+      '<label for="pv-lights">Guirlande <select id="pv-lights"><option value="soft">Scintillement doux</option><option value="chase">Chenillard lent</option><option value="sparkle">Étincelles</option><option value="steady">Fixe</option></select></label>' +
       '<label for="pv-reveal">Ouverture <select id="pv-reveal"><option value="scratch">Grattage</option><option value="door">Porte</option></select></label>' +
       '<button type="button" id="pv-reset">Refermer les cases</button>';
     document.body.insertBefore(bar, document.body.firstChild);
     bar.querySelector("#pv-style").value = S.style;
     bar.querySelector("#pv-reveal").value = S.reveal;
+    bar.querySelector("#pv-lights").value = S.lights;
+    bar.querySelector("#pv-lights").addEventListener("change", function (e) {
+      S.lights = e.target.value; root.setAttribute("data-lights", S.lights);
+    });
     bar.querySelector("#pv-date").addEventListener("change", function (e) {
       var p = e.target.value.split("-"); TODAY = { y: +p[0], m: +p[1], d: +p[2] };
       resetAnimations(true); buildGrid(); updateBanner();

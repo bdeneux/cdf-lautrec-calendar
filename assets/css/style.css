@@ -94,14 +94,32 @@ body {
 .garland .wire { fill: none; stroke: #9fbf98; stroke-width: 2; }
 :root[data-style="day"] .garland .wire { stroke: #0B4F2A; }
 .garland .bulb-cap { fill: #3b4a35; }
-.garland .bulb {
-  stroke: rgba(0,0,0,.35); stroke-width: 1;
-  animation: twinkle 2.4s ease-in-out infinite;
-}
-@keyframes twinkle {
-  0%, 100% { opacity: 1; filter: drop-shadow(0 0 5px currentColor); }
-  50% { opacity: .55; filter: none; }
-}
+.garland .bulb-off { fill: #2a2a22; }
+.garland .bulb { stroke: rgba(0,0,0,.35); stroke-width: 1; }
+.garland .bulb-shine { fill: #fff; opacity: .7; }
+.garland .halo { opacity: .45; }
+.garland .light > * { animation-delay: var(--d, 0s); }
+
+/* Effect "soft": each bulb slowly fades in and out, out of step */
+:root[data-lights="soft"] .garland .bulb { animation: lights-soft 4.5s ease-in-out infinite; animation-delay: var(--d); }
+:root[data-lights="soft"] .garland .halo { animation: halo-soft 4.5s ease-in-out infinite; animation-delay: var(--d); }
+@keyframes lights-soft { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+@keyframes halo-soft { 0%, 100% { opacity: .8; } 50% { opacity: 0; } }
+
+/* Effect "chase": three groups of bulbs light up in turn */
+:root[data-lights="chase"] .garland .bulb { animation: lights-chase 3.6s ease-in-out infinite; }
+:root[data-lights="chase"] .garland .halo { animation: halo-chase 3.6s ease-in-out infinite; }
+:root[data-lights="chase"] .garland .group-1 > * { animation-delay: -1.2s; }
+:root[data-lights="chase"] .garland .group-2 > * { animation-delay: -2.4s; }
+@keyframes lights-chase { 0%, 30% { opacity: 1; } 42%, 88% { opacity: .3; } 100% { opacity: 1; } }
+@keyframes halo-chase { 0%, 30% { opacity: .85; } 42%, 88% { opacity: 0; } 100% { opacity: .85; } }
+
+/* Effect "sparkle": lights stay on, one bulb now and then flashes */
+:root[data-lights="sparkle"] .garland .halo { animation: halo-sparkle 6s ease-in-out infinite; animation-delay: var(--d); }
+:root[data-lights="sparkle"] .garland .bulb-shine { animation: shine-sparkle 6s ease-in-out infinite; animation-delay: var(--d); }
+@keyframes halo-sparkle { 0%, 84%, 100% { opacity: .4; } 90% { opacity: 1; } }
+@keyframes shine-sparkle { 0%, 84%, 100% { opacity: .7; transform: scale(1); } 90% { opacity: 1; transform: scale(1.8); } }
+.garland .bulb-shine { transform-box: fill-box; transform-origin: center; }
 
 /* ---------- Page header ---------- */
 .header {

@@ -33,6 +33,10 @@ window.CALENDAR = {
     //               or "door"    (the tile swings open like a door)
     reveal: "scratch",
 
+    // String lights at the top: "soft" (slow twinkle), "chase" (groups
+    // light up in turn), "sparkle" (occasional flashes) or "steady"
+    lights: "soft",
+
     // Time zone used to decide which day it is.
     timeZone: "Europe/Paris",
 
