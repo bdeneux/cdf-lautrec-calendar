@@ -13,7 +13,7 @@
     lastDay: 24,
     style: "day",
     reveal: "scratch",
-    lights: "soft",
+    lights: "chase",
     timeZone: "Europe/Paris",
     previewEnabled: true,
   }, DATA.settings || {});
