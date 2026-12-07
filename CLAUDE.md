@@ -31,9 +31,10 @@ auprès du public :
   **gratte** (ou **ouvre**) la case et découvre l'annonce : texte, photo,
   vidéo, lien. Les cases peuvent aussi dévoiler des **souvenirs** (photos,
   vidéos des fêtes passées) : c'est expliqué dans la FAQ sous le
-  calendrier (`faq` dans `content.js`). Chaque case a une catégorie
-  (`announcement`, `memory`, `contest`) affichée en étiquette
-  (« Annonce », « Souvenir », « Jeu concours »).
+  calendrier (`faq` dans `content.js`). Chaque case peut avoir une catégorie
+  (`announcement`, `memory`, `contest`), simple note interne : elle
+  n'est plus affichée (retirée le 07/12/2026 à la demande de Benjamin,
+  l'étiquette dévoilait la case trop tôt et n'était pas esthétique).
 - Les cases des **jours passés** restent ouvrables, les **jours futurs**
   sont verrouillés (cadenas + message « Patience ! »).
 - **Mobile d'abord** : la majorité du public arrive depuis Facebook /

@@ -612,18 +612,3 @@ h1 {
 .faq-item summary:focus-visible { outline: 3px solid var(--occitan-red); outline-offset: 2px; border-radius: 12px; }
 .faq-item p { margin: 0 14px 12px; }
 
-/* ---------- Category badge in an opened card ---------- */
-.category {
-  display: inline-block;
-  margin-left: 6px;
-  padding: 1px 8px;
-  border: 2px solid var(--ink);
-  border-radius: 999px;
-  font-size: .68rem;
-  letter-spacing: .06em;
-  color: var(--ink);
-  vertical-align: 1px;
-}
-.category-announcement { background: var(--green-meadow); color: #fff; }
-.category-memory { background: #E85BB0; color: #fff; }
-.category-contest { background: var(--yellow); }

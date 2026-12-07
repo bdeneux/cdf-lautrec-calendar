@@ -232,8 +232,6 @@
       '" title="Vidéo" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>';
   }
 
-  var CATEGORIES = { announcement: "Annonce", memory: "Souvenir", contest: "Jeu concours" };
-
   function fillCard(day) {
     var d = DAYS[day] || { title: "Ça arrive !", text: "La case du jour est en train d'être déposée sous le sapin. Revenez dans quelques minutes !" };
     var h = "<h2 id=\"card-title\">" + escapeHtml(d.title || "") + "</h2>";
@@ -252,9 +250,7 @@
 
   function openCard(day, alreadyRevealed) {
     currentDay = day;
-    var cat = DAYS[day] && CATEGORIES[DAYS[day].category];
-    document.getElementById("card-date").innerHTML = "Case du " + dayName(day) +
-      (cat ? ' <span class="category category-' + DAYS[day].category + '">' + cat + "</span>" : "");
+    document.getElementById("card-date").textContent = "Case du " + dayName(day);
     fillCard(day);
     if (typeof card.showModal === "function") card.showModal(); else card.setAttribute("open", "");
     try { history.replaceState(null, "", location.pathname + location.search + "#jour-" + day); } catch (e) { /* ignore */ }

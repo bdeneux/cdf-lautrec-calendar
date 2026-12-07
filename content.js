@@ -73,7 +73,7 @@ window.CALENDAR = {
   /* -------------------------------------------------------------------
      DAYS (one block per day, keyed by the day of December)
      Fields (all optional except title):
-       category : "announcement", "memory" or "contest" (coloured badge)
+       category : "announcement", "memory" or "contest" (internal note, not shown)
        title    : heading of the day
        text     : body text
        image    : image path, e.g. "assets/img/cases/poster.jpg"
