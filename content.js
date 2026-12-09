@@ -93,5 +93,12 @@ window.CALENDAR = {
   days: {
     // Published days are appended below, one per day, at midnight.
     // ⇣ AUTOMATIC PUBLISHING ⇣
+    10: {
+      "category": "announcement",
+      "title": "Festaïres… à vos agendas !",
+      "text": "Pour ouvrir comme il se doit la première case de notre calendrier de l’avent nous commençons par LA révélation la plus importante… la date de notre fête 2027 !\n\nAlors réservez votre week end qui s’annonce festif, convivial et très carré !",
+      "image": "assets/img/days/affiche-fete-2027.jpg",
+      "caption": "Lautrec en fête 2027 : les 28, 29 et 30 mai."
+    },
   },
 };
