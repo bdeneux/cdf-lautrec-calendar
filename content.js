@@ -31,7 +31,7 @@ window.CALENDAR = {
 
     // How a day opens: "scratch" (scratch-off ticket)
     //               or "door"    (the tile swings open like a door)
-    reveal: "scratch",
+    reveal: "door", // chosen on 09/12 (scratch was used before)
 
     // String lights at the top: "chase" (chosen on 07/12: groups
     // light up in turn), "soft" (slow twinkle), "sparkle" or "steady"
@@ -58,7 +58,7 @@ window.CALENDAR = {
   faq: [
     {
       question: "Pourquoi un calendrier de l'avent ?",
-      answer: "Du {first} au {last} décembre, une case s'ouvre chaque jour : nos annonces, les infos de nos prochaines fêtes, et aussi des souvenirs en photos et en vidéos.\n\nGrattez, découvrez, partagez !",
+      answer: "Du {first} au {last} décembre, une case s'ouvre chaque jour : nos annonces, les infos de nos prochaines fêtes, et aussi des souvenirs en photos et en vidéos.\n\nOuvrez, découvrez, partagez !",
     },
     {
       question: "Pourquoi ça démarre le {first} ?",
@@ -66,7 +66,7 @@ window.CALENDAR = {
     },
     {
       question: "J'ai raté un jour, c'est grave ?",
-      answer: "Pas du tout : les cases des jours passés restent ouvertes, vous pouvez les gratter quand vous voulez.",
+      answer: "Pas du tout : les cases des jours passés restent ouvertes, vous pouvez les ouvrir quand vous voulez.",
     },
     {
       question: "Comment ne rien rater ?",

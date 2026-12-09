@@ -28,7 +28,7 @@ auprès du public :
   (`firstDay`). Fin le 24.
 - Chaque jour, le comité publie sur ses réseaux un lien vers la case du
   jour (`https://lautrecenfete.bananapps.fr/#jour-15`). Le visiteur
-  **gratte** (ou **ouvre**) la case et découvre l'annonce : texte, photo,
+  **ouvre** (ou **gratte**) la case et découvre l'annonce : texte, photo,
   vidéo, lien. Les cases peuvent aussi dévoiler des **souvenirs** (photos,
   vidéos des fêtes passées) : c'est expliqué dans la FAQ sous le
   calendrier (`faq` dans `content.js`). Chaque case peut avoir une catégorie
@@ -67,7 +67,7 @@ Deux pistes proposées dans `content.js` → `style`. **Retenue : `day`**
   lumineux et plus proche du blason.
 
 Deux façons d'ouvrir une case, réglage `reveal`. **Retenue :
-`scratch`** (validé par Benjamin le 01/12/2026) :
+`door`** (choix de Benjamin le 09/12/2026, `scratch` avant) :
 
 - **`scratch`** : une fenêtre s'ouvre avec un ticket doré à gratter au
   doigt ; au-delà de 50 % gratté, tout se dévoile (bouton « Tout dévoiler »
