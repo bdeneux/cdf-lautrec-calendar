@@ -91,12 +91,13 @@ images et les éventuelles animations spéciales sont gardés **hors du
 dépôt**, dans le dossier privé du projet Claude (`calendrier-contenu/`,
 avec un fichier `CONTEXTE-PRIVE.md` qui détaille le planning).
 
-Chaque nuit à **minuit (heure de Paris)**, du 10 au 24 décembre, une tâche
+Chaque nuit à **minuit (heure de Paris)**, du 10 au 24 décembre (avec un
+second passage de sécurité à 7 h, Benjamin poste à 10 h), une tâche
 planifiée de Claude publie la case du jour :
 
 ```bash
 node tools/publish-day.js <private-dir> <day>   # adds the day to content.js
-git commit -am "feat(content): publish day <day>" && git push origin main
+git add -A && git commit -m "feat(content): publish day <day>" && git push origin main
 ```
 
 GitHub Pages redéploie en une minute environ. Entre minuit et la
