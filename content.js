@@ -100,5 +100,11 @@ window.CALENDAR = {
       "image": "assets/img/days/affiche-fete-2027.jpg",
       "caption": "Lautrec en fête 2027 : les 28, 29 et 30 mai."
     },
+    11: {
+      "category": "memory",
+      "title": "Souvenir Mai 2024",
+      "text": "Quelle fête cette année-là… vous y étiez ??\nUn mélange musical entre Sangria Grat’8 et Goulamas’K pour une soirée de folie !",
+      "image": "assets/img/days/souvenir-mai-2024.jpg"
+    },
   },
 };
