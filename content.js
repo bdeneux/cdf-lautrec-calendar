@@ -106,5 +106,11 @@ window.CALENDAR = {
       "text": "Quelle fête cette année-là… vous y étiez ??\nUn mélange musical entre Sangria Grat’8 et Goulamas’K pour une soirée de folie !",
       "image": "assets/img/days/souvenir-mai-2024.jpg"
     },
+    12: {
+      "category": "contest",
+      "title": "JEU CONCOURS 🎁",
+      "text": "Gagnez votre bandana aux couleurs du comité pour être dans le thème de la prochaine fête !\nPour cela rien de plus simple : likez notre post du 12 décembre sur Instagram et Facebook et identifiez un.e ami.e en commentaire !!\nLe tirage au sort des 5 gagnants aura lieu à la fin du mois.",
+      "image": "assets/img/days/jeu-bandana.jpg"
+    },
   },
 };
