@@ -112,5 +112,11 @@ window.CALENDAR = {
       "text": "Gagnez votre bandana aux couleurs du comité pour être dans le thème de la prochaine fête !\nPour cela rien de plus simple : likez notre post du 12 décembre sur Instagram et Facebook et identifiez un.e ami.e en commentaire !!\nLe tirage au sort des 5 gagnants aura lieu à la fin du mois.",
       "image": "assets/img/days/jeu-bandana.jpg"
     },
+    13: {
+      "category": "announcement",
+      "title": "A Lautrec, on aime les produits locaux !",
+      "text": "C’est pourquoi la bandas 100% tarnaise Gen’s Band est de retour pour animer la fête.\nPréparez-vous, ils sont nombreux !!",
+      "image": "assets/img/days/gens-band.jpg"
+    },
   },
 };
