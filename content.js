@@ -118,5 +118,11 @@ window.CALENDAR = {
       "text": "C’est pourquoi la bandas 100% tarnaise Gen’s Band est de retour pour animer la fête.\nPréparez-vous, ils sont nombreux !!",
       "image": "assets/img/days/gens-band.jpg"
     },
+    14: {
+      "category": "memory",
+      "title": "Souvenir Mai 2024",
+      "text": "Ce qu’on aime au comité ? Le défi et les records !\nLa réussite d’une fête, on la calcule en nombre de fûts de bière vendus… alors à votre avis, en 2024, notre nouveau record de fûts était de combien ?? 53 - 120 - 149 - 156 ??\nPetit indice… on n’aime pas quand ça tombe rond.",
+      "image": "assets/img/days/souvenir-record-futs.jpg"
+    },
   },
 };
