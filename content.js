@@ -124,5 +124,11 @@ window.CALENDAR = {
       "text": "Ce qu’on aime au comité ? Le défi et les records !\nLa réussite d’une fête, on la calcule en nombre de fûts de bière vendus… alors à votre avis, en 2024, notre nouveau record de fûts était de combien ?? 53 - 120 - 149 - 156 ??\nPetit indice… on n’aime pas quand ça tombe rond.",
       "image": "assets/img/days/souvenir-record-futs.jpg"
     },
+    15: {
+      "category": "announcement",
+      "title": "Ça roule à Lautrec !",
+      "text": "Nos courses de caisse vous ont séduits durant ces 4 éditions de Lautrec en fête ! Entre virages, pentes, déguisements et chutes, vous nous avez fait vivre de multiples émotions.\nCette année, place à la nouveauté… restez à l’affût pour découvrir ce qu’on vous prépare 🤫",
+      "video": "assets/videos/courses-caisse.mp4"
+    },
   },
 };
