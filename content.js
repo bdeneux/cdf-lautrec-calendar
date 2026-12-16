@@ -130,5 +130,11 @@ window.CALENDAR = {
       "text": "Nos courses de caisse vous ont séduits durant ces 4 éditions de Lautrec en fête ! Entre virages, pentes, déguisements et chutes, vous nous avez fait vivre de multiples émotions.\nCette année, place à la nouveauté… restez à l’affût pour découvrir ce qu’on vous prépare 🤫",
       "video": "assets/videos/courses-caisse.mp4"
     },
+    16: {
+      "category": "announcement",
+      "title": "Vous connaissez Disney ?",
+      "text": "C’est bien, mais en rock c’est encore mieux !!\nCe groupe promet un show festif, explosif et intergénérationnel, et c’est à Lautrec que ça se passera. Rendez-vous en mai prochain ! 🎉\nHakuna Matata !",
+      "image": "assets/img/days/cartoon.jpg"
+    },
   },
 };
