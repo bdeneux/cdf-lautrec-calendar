@@ -136,5 +136,11 @@ window.CALENDAR = {
       "text": "C’est bien, mais en rock c’est encore mieux !!\nCe groupe promet un show festif, explosif et intergénérationnel, et c’est à Lautrec que ça se passera. Rendez-vous en mai prochain ! 🎉\nHakuna Matata !",
       "image": "assets/img/days/cartoon.jpg"
     },
+    17: {
+      "category": "memory",
+      "title": "Souvenir Marché de Noël 2024",
+      "text": "Parce que comme au rugby, tout part de l’équipe, depuis 5 ans maintenant nous donnons tout avec Les Aillets de Lautrec pour vous faire profiter à fond du marché de Noël de Lautrec !\nLe père Noël est notre capitaine !",
+      "image": "assets/img/days/souvenir-marche-noel-2024.jpg"
+    },
   },
 };
