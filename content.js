@@ -142,5 +142,11 @@ window.CALENDAR = {
       "text": "Parce que comme au rugby, tout part de l’équipe, depuis 5 ans maintenant nous donnons tout avec Les Aillets de Lautrec pour vous faire profiter à fond du marché de Noël de Lautrec !\nLe père Noël est notre capitaine !",
       "image": "assets/img/days/souvenir-marche-noel-2024.jpg"
     },
+    18: {
+      "category": "announcement",
+      "title": "Qui l’aurait cru ?",
+      "text": "Eh oui, Ronan est un super DJ, mais il est avant tout Lautrécois ! Il a grandi, comme beaucoup d’entre nous, au milieu de cette fête qui nous tient tant à cœur. Et il sera de retour sur la scène de Lautrec en 2027.\nEt vous alors, depuis quand venez-vous à la fête de Lautrec ?",
+      "image": "assets/img/days/ronan-gendey.jpg"
+    },
   },
 };
