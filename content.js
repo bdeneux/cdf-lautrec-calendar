@@ -148,5 +148,11 @@ window.CALENDAR = {
       "text": "Eh oui, Ronan est un super DJ, mais il est avant tout Lautrécois ! Il a grandi, comme beaucoup d’entre nous, au milieu de cette fête qui nous tient tant à cœur. Et il sera de retour sur la scène de Lautrec en 2027.\nEt vous alors, depuis quand venez-vous à la fête de Lautrec ?",
       "image": "assets/img/days/ronan-gendey.jpg"
     },
+    19: {
+      "category": "announcement",
+      "title": "C’est le jour J ! 🎄",
+      "text": "Le marché de Noël ouvre ses portes. Rendez-vous à partir de 14 h pour plonger dans la magie de Noël ✨✨",
+      "image": "assets/img/days/programme-marche-noel.jpg"
+    },
   },
 };
