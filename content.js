@@ -160,5 +160,10 @@ window.CALENDAR = {
       "text": "Merci à tous d’être venus partager un bout de Noël avec nous, on vous souhaite de joyeuses fêtes !!\nEt surtout restez connectés, on vous prépare encore de belles surprises 😉",
       "image": "assets/img/days/merci-marche-noel.jpg"
     },
+    20: {
+      "category": "announcement",
+      "title": "Oups !",
+      "text": "Le lutin a fait la fête trop tard, cette case est restée fermée 😅"
+    },
   },
 };
