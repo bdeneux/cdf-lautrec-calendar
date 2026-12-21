@@ -154,5 +154,11 @@ window.CALENDAR = {
       "text": "Le marché de Noël ouvre ses portes. Rendez-vous à partir de 14 h pour plonger dans la magie de Noël ✨✨",
       "image": "assets/img/days/programme-marche-noel.jpg"
     },
+    21: {
+      "category": "memory",
+      "title": "Marché pluvieux, marché heureux !",
+      "text": "Merci à tous d’être venus partager un bout de Noël avec nous, on vous souhaite de joyeuses fêtes !!\nEt surtout restez connectés, on vous prépare encore de belles surprises 😉",
+      "image": "assets/img/days/merci-marche-noel.jpg"
+    },
   },
 };
