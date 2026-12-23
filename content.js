@@ -165,5 +165,12 @@ window.CALENDAR = {
       "title": "Oups !",
       "text": "Le lutin a fait la fête trop tard, cette case est restée fermée 😅"
     },
+    23: {
+      "category": "contest",
+      "title": "Au départ c’était juste une blague…",
+      "text": "Et puis finalement, comme on l’a déjà dit, on aime les défis, alors oui, vous ne rêvez pas : nous organisons le premier tournoi de boules carrées de Lautrec !!\nPlus d’informations vous seront données plus tard, mais en attendant :\n\n⚠️ INSCRIPTION À GAGNER ⚠️\n\nLes apprentis pères Noël que nous sommes offrent 1 inscription pour une équipe participante !\nL’idée vous plaît ? Likez notre post du 23 décembre sur Instagram et Facebook et identifiez un.e ami.e en commentaire pour former votre équipe !\nLe tirage au sort de l’équipe gagnant son inscription aura lieu à la fin du mois.",
+      "image": "assets/img/days/concours-boule-carree.jpg",
+      "animation": "square-boule"
+    },
   },
 };
