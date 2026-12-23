@@ -172,5 +172,10 @@ window.CALENDAR = {
       "image": "assets/img/days/concours-boule-carree.jpg",
       "animation": "square-boule"
     },
+    22: {
+      "category": "announcement",
+      "title": "Oups !",
+      "text": "Le lutin a fait la fête trop tard, cette case est restée fermée 😅"
+    },
   },
 };
