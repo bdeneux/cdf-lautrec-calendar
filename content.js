@@ -177,5 +177,11 @@ window.CALENDAR = {
       "title": "Oups !",
       "text": "Le lutin a fait la fête trop tard, cette case est restée fermée 😅"
     },
+    24: {
+      "category": "contest",
+      "title": "Vous ne rêvez pas !",
+      "text": "Le comité des fêtes de Lautrec est très heureux d’offrir 1 place pour le festival Pause Guitare !\nCe que nous aimons plus que tout, c’est vous faire plaisir, et cette année on vous gâte. Alors, qui sera là en mai prochain ??\nPour participer au tirage au sort, likez et commentez notre post du 24 décembre sur Instagram et Facebook !",
+      "image": "assets/img/days/pause-guitare.jpg"
+    },
   },
 };
